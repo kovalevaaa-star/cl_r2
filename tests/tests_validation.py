@@ -10,5 +10,5 @@ class TestValidateEpsg:
         assert "целым числом" in msg
 
     def test_empty(self):
-        ok, msg = Processor.validate_epsg("")
+        ok, _ = Processor.validate_epsg("")
         assert not ok
