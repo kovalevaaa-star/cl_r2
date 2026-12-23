@@ -5,8 +5,8 @@ description=Обрезка слоёв OSM по административной 
 about=Плагин обрезает векторные слои OpenStreetMap по полигону административной границы,
     выбранному по атрибуту, и перепроецирует результат в заданную систему координат.
 version=1.0.0
-author=KalmikovStepan
-email=kalmykovstepan4@gmail.com
+author=KovalevaArina
+email=kovalevaaa2006@mail.ru
 tracker=https://github.com/NickiCat/clip_reproject/issues
 repository=https://github.com/NickiCat/clip_reproject
 homepage=https://github.com/NickiCat/clip_reproject#readme
