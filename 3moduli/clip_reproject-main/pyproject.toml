@@ -15,3 +15,8 @@ pythonpath = ["."]
 [tool.coverage.run]
 source = ["clip_reproject"]
 omit = ["*/resources.py", "*/*__init__.py"]
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+ignore = ["E501"]
